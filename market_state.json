@@ -1,13 +1,13 @@
 {
-  "day": 410,
+  "day": 411,
   "seed": 918273,
-  "generatedAtUtc": "2026-12-30T14:44:12.6193575Z",
+  "generatedAtUtc": "2026-12-30T22:10:26.2189675Z",
   "stocks": [
     {
       "ticker": "NXT",
-      "price": 90.3,
-      "changePercent": 0.85,
-      "sectorTrend": 0.0372,
+      "price": 89.42,
+      "changePercent": -0.97,
+      "sectorTrend": 0.1148,
       "dividendPerShare": 0.0,
       "dividendIntervalDays": 0,
       "lastDividendDay": 0,
@@ -15,9 +15,9 @@
     },
     {
       "ticker": "QBT",
-      "price": 63.65,
-      "changePercent": 1.24,
-      "sectorTrend": 0.0372,
+      "price": 63.14,
+      "changePercent": -0.8,
+      "sectorTrend": 0.1148,
       "dividendPerShare": 0.0,
       "dividendIntervalDays": 0,
       "lastDividendDay": 0,
@@ -25,9 +25,9 @@
     },
     {
       "ticker": "OAI",
-      "price": 128.4,
-      "changePercent": 1.45,
-      "sectorTrend": 0.0372,
+      "price": 126.9,
+      "changePercent": -1.17,
+      "sectorTrend": 0.1148,
       "dividendPerShare": 0.0,
       "dividendIntervalDays": 0,
       "lastDividendDay": 0,
@@ -35,9 +35,9 @@
     },
     {
       "ticker": "SNS",
-      "price": 57.98,
-      "changePercent": -0.17,
-      "sectorTrend": 0.0372,
+      "price": 57.87,
+      "changePercent": -0.19,
+      "sectorTrend": 0.1148,
       "dividendPerShare": 0.0,
       "dividendIntervalDays": 0,
       "lastDividendDay": 0,
@@ -45,29 +45,29 @@
     },
     {
       "ticker": "GVT",
-      "price": 58.49,
-      "changePercent": -0.03,
-      "sectorTrend": -0.8641,
+      "price": 58.03,
+      "changePercent": -0.79,
+      "sectorTrend": 0.5143,
       "dividendPerShare": 0.029,
       "dividendIntervalDays": 7,
       "lastDividendDay": 406,
-      "cumulativeReturnSinceDividend": -0.030017
+      "cumulativeReturnSinceDividend": -0.037646
     },
     {
       "ticker": "TMO",
-      "price": 103.89,
-      "changePercent": -1.09,
-      "sectorTrend": -0.8641,
+      "price": 104.13,
+      "changePercent": 0.23,
+      "sectorTrend": 0.5143,
       "dividendPerShare": 0.1829,
       "dividendIntervalDays": 14,
       "lastDividendDay": 406,
-      "cumulativeReturnSinceDividend": -0.018609
+      "cumulativeReturnSinceDividend": -0.016342
     },
     {
       "ticker": "SRC",
-      "price": 33.6,
-      "changePercent": -0.15,
-      "sectorTrend": -0.8641,
+      "price": 34.22,
+      "changePercent": 1.85,
+      "sectorTrend": 0.5143,
       "dividendPerShare": 0.0,
       "dividendIntervalDays": 0,
       "lastDividendDay": 0,
@@ -75,9 +75,9 @@
     },
     {
       "ticker": "HYD",
-      "price": 95.66,
-      "changePercent": 0.28,
-      "sectorTrend": -0.8641,
+      "price": 95.71,
+      "changePercent": 0.05,
+      "sectorTrend": 0.5143,
       "dividendPerShare": 0.0,
       "dividendIntervalDays": 0,
       "lastDividendDay": 0,
@@ -85,59 +85,59 @@
     },
     {
       "ticker": "APX",
-      "price": 75.13,
-      "changePercent": -0.41,
-      "sectorTrend": -0.1746,
+      "price": 75.08,
+      "changePercent": -0.07,
+      "sectorTrend": -0.5675,
       "dividendPerShare": 0.0584,
       "dividendIntervalDays": 7,
       "lastDividendDay": 406,
-      "cumulativeReturnSinceDividend": 0.001467
+      "cumulativeReturnSinceDividend": 0.000801
     },
     {
       "ticker": "STC",
-      "price": 82.39,
-      "changePercent": -0.24,
-      "sectorTrend": -0.1746,
+      "price": 82.71,
+      "changePercent": 0.39,
+      "sectorTrend": -0.5675,
       "dividendPerShare": 0.1101,
       "dividendIntervalDays": 14,
       "lastDividendDay": 406,
-      "cumulativeReturnSinceDividend": 0.006229
+      "cumulativeReturnSinceDividend": 0.010137
     },
     {
       "ticker": "NVA",
-      "price": 68.1,
-      "changePercent": -0.35,
-      "sectorTrend": -0.1746,
+      "price": 68.03,
+      "changePercent": -0.1,
+      "sectorTrend": -0.5675,
       "dividendPerShare": 0.0637,
       "dividendIntervalDays": 7,
       "lastDividendDay": 406,
-      "cumulativeReturnSinceDividend": -0.008012
+      "cumulativeReturnSinceDividend": -0.009032
     },
     {
       "ticker": "CRD",
-      "price": 66.56,
-      "changePercent": -0.02,
-      "sectorTrend": -0.1746,
+      "price": 66.62,
+      "changePercent": 0.09,
+      "sectorTrend": -0.5675,
       "dividendPerShare": 0.0571,
       "dividendIntervalDays": 14,
       "lastDividendDay": 406,
-      "cumulativeReturnSinceDividend": 0.008333
+      "cumulativeReturnSinceDividend": 0.009242
     },
     {
       "ticker": "MDV",
-      "price": 55.34,
-      "changePercent": 0.25,
-      "sectorTrend": 0.3569,
+      "price": 55.05,
+      "changePercent": -0.52,
+      "sectorTrend": 0.5469,
       "dividendPerShare": 0.0188,
       "dividendIntervalDays": 7,
       "lastDividendDay": 406,
-      "cumulativeReturnSinceDividend": 0.010408
+      "cumulativeReturnSinceDividend": 0.005113
     },
     {
       "ticker": "BGN",
-      "price": 23.45,
-      "changePercent": 2.31,
-      "sectorTrend": 0.3569,
+      "price": 23.52,
+      "changePercent": 0.3,
+      "sectorTrend": 0.5469,
       "dividendPerShare": 0.0,
       "dividendIntervalDays": 0,
       "lastDividendDay": 0,
@@ -145,39 +145,39 @@
     },
     {
       "ticker": "CRP",
-      "price": 106.4,
-      "changePercent": 0.42,
-      "sectorTrend": 0.3569,
+      "price": 107.04,
+      "changePercent": 0.6,
+      "sectorTrend": 0.5469,
       "dividendPerShare": 0.0826,
       "dividendIntervalDays": 14,
       "lastDividendDay": 406,
-      "cumulativeReturnSinceDividend": 0.003016
+      "cumulativeReturnSinceDividend": 0.009049
     },
     {
       "ticker": "HLT",
-      "price": 88.05,
-      "changePercent": -0.29,
-      "sectorTrend": 0.3569,
+      "price": 88.49,
+      "changePercent": 0.5,
+      "sectorTrend": 0.5469,
       "dividendPerShare": 0.0548,
       "dividendIntervalDays": 7,
       "lastDividendDay": 406,
-      "cumulativeReturnSinceDividend": -0.009116
+      "cumulativeReturnSinceDividend": -0.004164
     },
     {
       "ticker": "FMC",
-      "price": 62.05,
-      "changePercent": -0.66,
-      "sectorTrend": 0.0845,
+      "price": 62.11,
+      "changePercent": 0.1,
+      "sectorTrend": -0.0688,
       "dividendPerShare": 0.0916,
       "dividendIntervalDays": 14,
       "lastDividendDay": 406,
-      "cumulativeReturnSinceDividend": -0.0072
+      "cumulativeReturnSinceDividend": -0.00624
     },
     {
       "ticker": "UBN",
-      "price": 73.4,
-      "changePercent": 0.14,
-      "sectorTrend": 0.0845,
+      "price": 73.49,
+      "changePercent": 0.12,
+      "sectorTrend": -0.0688,
       "dividendPerShare": 0.0,
       "dividendIntervalDays": 0,
       "lastDividendDay": 0,
@@ -185,39 +185,49 @@
     },
     {
       "ticker": "GLC",
-      "price": 110.29,
-      "changePercent": -0.38,
-      "sectorTrend": 0.0845,
+      "price": 110.19,
+      "changePercent": -0.09,
+      "sectorTrend": -0.0688,
       "dividendPerShare": 0.0603,
       "dividendIntervalDays": 7,
       "lastDividendDay": 406,
-      "cumulativeReturnSinceDividend": -0.002172
+      "cumulativeReturnSinceDividend": -0.003077
     },
     {
       "ticker": "LUX",
-      "price": 139.67,
-      "changePercent": -1.06,
-      "sectorTrend": 0.0845,
+      "price": 140.41,
+      "changePercent": 0.53,
+      "sectorTrend": -0.0688,
       "dividendPerShare": 0.0545,
       "dividendIntervalDays": 14,
       "lastDividendDay": 406,
-      "cumulativeReturnSinceDividend": -0.005554
+      "cumulativeReturnSinceDividend": -0.000285
     }
   ],
   "news": [
     {
-      "id": "d410-news-0",
-      "category": "Consumer",
-      "impactLevel": "Moderate",
-      "headline": "The Consumer sector faces moderate pressure amid market concerns",
-      "body": "Analysts note negative sentiment around The Consumer sector, citing consumer-related developments.",
+      "id": "d411-news-0",
+      "category": "Finance",
+      "impactLevel": "Minor",
+      "headline": "The Finance sector sees minor boost amid strong outlook",
+      "body": "Analysts note positive sentiment around The Finance sector, citing finance-related developments.",
       "affectedTickers": [
-        "FMC",
-        "UBN",
-        "GLC",
-        "LUX"
+        "APX",
+        "STC",
+        "NVA",
+        "CRD"
+      ]
+    },
+    {
+      "id": "d411-news-1",
+      "category": "Technology",
+      "impactLevel": "Minor",
+      "headline": "QBT faces minor pressure amid market concerns",
+      "body": "Analysts note negative sentiment around QBT, citing technology-related developments.",
+      "affectedTickers": [
+        "QBT"
       ]
     }
   ],
-  "marketSummary": "Day 410: market up 0.1% on average. BGN led gains (+2.31%), TMO lagged (-1.09%)."
+  "marketSummary": "Day 411: market up 0% on average. SRC led gains (+1.85%), OAI lagged (-1.17%)."
 }
